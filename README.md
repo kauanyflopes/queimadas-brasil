@@ -1,6 +1,6 @@
 # Queimadas no Brasil: plataforma de dados de ponta a ponta
 
-**Dashboard no ar:** _cole aqui o link do Streamlit_
+**Dashboard no ar:** https://queimadas-brasil-kcgjjrnwstlagdqwdd7ruj.streamlit.app/
 
 Coleta diária dos focos de calor do [INPE (Programa Queimadas)](https://data.inpe.br/queimadas/), limpeza reprodutível, análise e dashboard.
 
